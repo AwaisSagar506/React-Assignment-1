@@ -1,0 +1,59 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e5e7eb;
+}
+
+.tasbeeh {
+  background: #1f2937;
+  padding: 40px;
+  border-radius: 30px;
+  text-align: center;
+  width: 250px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.heading{
+  color: white;
+  font-size: 4rem;
+}
+.count {
+  background: black;
+  color: white;
+  font-size: 60px;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.count-btn {
+  width: 100%;
+  background: #22c55e;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.reset-btn {
+  width: 100%;
+  background: #ef4444;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.count-btn:hover {
+  background: #16a34a;
+}
+
+.reset-btn:hover {
+  background: #dc2626;
+}
